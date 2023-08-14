@@ -1,2 +1,4 @@
 #  Bem-vindo ao Wiki do Projeto Final de Programação Orientada a Objetos!
 Olá, caros desenvolvedores e entusiastas! Este espaço foi criado para ser um guia completo e colaborativo sobre o meu projeto final, focado em "Gerenciamento de Projetos em Equipe" utilizando C#. Aqui, você encontrará informações detalhadas sobre o desenvolvimento, as decisões de design, tutoriais, dicas e muito mais.
+## Porque "Gerenciamento de projetos em Equipe"?
+Na verdade a escolha do projeto se dá como uma ideia pessoal mas não tão ambiciosa assim que é a criação de um sistema organizacional em equipe para os cuidados ou gerenciamentos de uma casa. Onde irei aplicar os conceitos aprendidos em Orientação a Objetos para a criação de um aplicativo para auxiliar eu e minha esposa nesta nova experiência que estamos começando a passar juntos que seria morar juntos e dividir uma casa.
