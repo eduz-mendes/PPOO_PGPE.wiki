@@ -1,0 +1,2 @@
+#  Bem-vindo ao Wiki do Projeto Final de Programação Orientada a Objetos!
+Olá, caros desenvolvedores e entusiastas! Este espaço foi criado para ser um guia completo e colaborativo sobre o meu projeto final, focado em "Gerenciamento de Projetos em Equipe" utilizando C#. Aqui, você encontrará informações detalhadas sobre o desenvolvimento, as decisões de design, tutoriais, dicas e muito mais.
